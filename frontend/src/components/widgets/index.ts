@@ -1,0 +1,8 @@
+export { TasksWidget } from './TasksWidget'
+export { WeatherWidget } from './WeatherWidget'
+export { DevicesWidget } from './DevicesWidget'
+export { ProductivityWidget } from './ProductivityWidget'
+export { NotificationsWidget } from './NotificationsWidget'
+export { CalendarWidget } from './CalendarWidget'
+export { ClockWidget } from './ClockWidget'
+export { NotesWidget } from './NotesWidget'
